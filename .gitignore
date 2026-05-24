@@ -1,0 +1,43 @@
+# Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Persona (user-specific)
+persona.md
+
+# Database
+*.db
+*.db-journal
+*.db.bak*
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# OS
+Thumbs.db
